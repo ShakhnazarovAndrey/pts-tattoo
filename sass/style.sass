@@ -1,0 +1,244 @@
+@import 'resets.scss'
+@import 'normalizez.scss'
+@font-face 
+    font-family: 'Futurall'
+    src: url('../fonts/futuralt_bold.ttf')
+    font-weight: bold
+    font-style: normal
+html
+    font-family: 'Futurall'
+    font-weight: bold
+    scroll-behavior: smooth
+*
+    box-sizing: border-box
+.container
+    max-width: 1140px
+    margin: 0 auto
+    position: relative
+.main-section
+    position: relative
+    min-height: 856px
+    background: #060606
+    padding-top: 16px
+    
+    overflow: hidden
+    &__logo
+        width: 113px
+        height: 113px
+        margin-right: 50px
+    &__nav-container
+        display: flex
+        
+        align-items: center
+
+.nav-menu
+    display: flex
+    align-items: center
+    &__list
+        display: flex
+        margin: 0
+        padding: 0
+        list-style: none
+        gap: 98px
+    &__list-item
+        color: #FFFFFF
+        
+        font-size: 20px
+        a
+            text-decoration: none
+            color: #FFFFFF
+    &__main-btn
+        width: 228px
+        height: 61px
+    &__lk-button
+        margin-left: 117px
+.left-wrapper
+    position: relative
+    &__title
+        
+        padding-top: 85px
+        padding-bottom: 8px 
+        margin-bottom: 0
+        margin-top: 0
+    &__text
+        line-height: 32px
+    
+.title
+    font-size: 48px
+    color: #FFFFFF  
+    
+.text
+    color: #FFFFFF 
+    font-size: 24px
+    
+    
+
+.right-wrapper
+    position: absolute
+    width: 734px
+    right: -160px
+    top: 0px  
+    padding-top: 88px    
+    &__img
+        width: 501px
+        height: 669px
+.second-section
+    background: #060606
+    max-height: 650px
+    padding-top: 98px
+    &__title
+        margin-bottom: 98px
+.portfolio-carousel
+    position: relative  
+    width: 100%
+    min-width: 1140px
+    margin: 0 auto
+    overflow: 
+.carousel-track-container
+    overflow: hidden 
+    padding: 20px 0
+    
+.carousel-track
+    display: flex
+    transition: transform 0.5s ease
+    gap 15px
+    padding: -1px 50px
+.carousel-slide
+    width: 300px
+    height: 400px
+    flex-shrink: 0
+    position: relative
+    cursor: pointer
+    transition: transform 0.3s ease
+    border-radius: 8px
+    overflow: hidden
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1)
+    margin: 0 7.5px
+.carousel-slide:hover
+    transform: scale(1.03)
+.carousel-slide img
+    width: 100%
+    height: 100%
+    display: block
+    object-fit: cover
+.carousel-button
+    position: absolute
+    top: 50%
+    transform: translateY(-50%)
+    width: 50px
+    height: 50px
+    border-radius: 50%
+    background-color: #FFFFFF
+    border: none
+    font-size: 24px
+    cursor: pointer
+    z-index: 10
+    transition: background-color 0.3s ease
+.carousel-button:hover
+    background-color: #ffffff
+.carousel-button.prev
+    left: 10px
+.carousel-button.next
+    right: 10px
+
+
+.third-section
+    background: #060606
+    min-height: 881px
+    padding-top: 98px
+    &__title
+        margin-bottom: 98px
+.img
+    width: 367px
+    height: 245px
+.fourth-section
+    background: #060606
+    min-height: 700px
+    &__online
+        top: 20px
+        right: 3px
+    
+    &__container
+        max-width: 1140px
+        margin: 0 auto  
+        display: flex
+        gap: 30px
+        align-items: flex-start 
+    &__img
+        width: 379px
+        height: 284px
+        
+        
+    /* padding-top: 98px */
+    &__title
+        margin-bottom: 58px
+    &__adress
+        margin-bottom: 8px
+        
+    &__left-wrapper
+        width: 555px
+        display: flex
+        flex-direction: column
+        
+    &__right-wrapper
+        width: 735px
+        flex: 1
+.register
+    position: relative
+    display: flex
+    flex-direction: column
+    align-items: center
+    top: 90px
+    &__img
+        width:  379px
+        height: 284px 
+        top: -57px
+        right: 0 
+        position: relative
+    &__online
+        right: 90px
+        margin: 0 
+        z-index: 10000 
+        text-align: center  
+    &__cursor
+        width: 88px
+        height: 66px
+        position: relative
+        right: -51px
+        top: -170px
+.footer
+    min-height: 231px
+    background: #060606
+    &__container
+        display: flex
+        flex-wrap: wrap
+        gap: 30px
+        justify-content: space-between
+    &__column
+        flex: 1 1 220px
+        font-size: 14px
+    &__logo
+        width: 113px
+        height: 113px
+        margin-bottom: 20px
+    &__logo-text
+        font-size: 36px
+        color: #FFFFFF
+    &__title
+        font-size: 18px
+        color: #FFFFFF
+        margin: 15px 0 8px
+    &__text
+        color: #FFFFFF
+        margin-bottom: 8px
+    &__media
+        position: relative
+        top: 51px
+    &__media-tg
+        margin-right: 10px
+    &__payments
+        position: relative
+        top: 56px
+    &__payments-visa
+        position: relative
+        top: -7px
